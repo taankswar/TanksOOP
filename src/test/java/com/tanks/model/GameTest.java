@@ -209,4 +209,81 @@ class GameTest {
         ShotResult result = game.shoot("T1");
         assertNull(result); // Нет цели на линии огня
     }
+
+    @Test
+    void testHitZone_Front() {
+        Game game = new Game(42L, 20, 20);
+
+        Tank target = new MediumTank("target", new Position(10, 10), Direction.UP);
+        Tank shooter = new HeavyTank("shooter", new Position(10, 5), Direction.DOWN);
+
+        // Очищаем клетки под танками И путь между ними
+        for (int y = 5; y <= 10; y++) {
+            game.getBoard().setCell(10, y, Board.EMPTY);
+        }
+
+        game.addTank(target);
+        game.addTank(shooter);
+
+        ShotResult result = game.shoot("shooter");
+        assertNotNull(result, "Выстрел должен попасть");
+        assertEquals(ArmorZone.FRONT, result.hitZone(), "Стрелок спереди → лоб");
+    }
+
+    @Test
+    void testHitZone_Rear() {
+        Game game = new Game(42L, 20, 20);
+
+        Tank target = new MediumTank("target", new Position(10, 10), Direction.UP);
+        Tank shooter = new HeavyTank("shooter", new Position(10, 15), Direction.UP);
+
+        for (int y = 10; y <= 15; y++) {
+            game.getBoard().setCell(10, y, Board.EMPTY);
+        }
+
+        game.addTank(target);
+        game.addTank(shooter);
+
+        ShotResult result = game.shoot("shooter");
+        assertNotNull(result, "Выстрел должен попасть");
+        assertEquals(ArmorZone.REAR, result.hitZone(), "Стрелок сзади → корма");
+    }
+
+    @Test
+    void testHitZone_LeftSide() {
+        Game game = new Game(42L, 20, 20);
+
+        Tank target = new MediumTank("target", new Position(10, 10), Direction.UP);
+        Tank shooter = new HeavyTank("shooter", new Position(5, 10), Direction.RIGHT);
+
+        for (int x = 5; x <= 10; x++) {
+            game.getBoard().setCell(x, 10, Board.EMPTY);
+        }
+
+        game.addTank(target);
+        game.addTank(shooter);
+
+        ShotResult result = game.shoot("shooter");
+        assertNotNull(result, "Выстрел должен попасть");
+        assertEquals(ArmorZone.LEFT_SIDE, result.hitZone(), "Стрелок слева → левый борт");
+    }
+
+    @Test
+    void testHitZone_RightSide() {
+        Game game = new Game(42L, 20, 20);
+
+        Tank target = new MediumTank("target", new Position(10, 10), Direction.UP);
+        Tank shooter = new HeavyTank("shooter", new Position(15, 10), Direction.LEFT);
+
+        for (int x = 10; x <= 15; x++) {
+            game.getBoard().setCell(x, 10, Board.EMPTY);
+        }
+
+        game.addTank(target);
+        game.addTank(shooter);
+
+        ShotResult result = game.shoot("shooter");
+        assertNotNull(result, "Выстрел должен попасть");
+        assertEquals(ArmorZone.RIGHT_SIDE, result.hitZone(), "Стрелок справа → правый борт");
+    }
 }

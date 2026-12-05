@@ -17,12 +17,12 @@ public class Game {
     /**
      * Инициализирует новую игру.
      *
-     * @param seed   зерно генератора случайных чисел (для воспроизводимости)
+     * @param seed   зерно генератора случайных чисел
      * @param width  ширина поля
      * @param height высота поля
      */
     public Game(long seed, int width, int height) {
-        // ЕДИНЫЙ генератор на всю игру
+        // единый генератор на всю игру
         this.random = new Random(seed);
 
         MapGenerator generator = new MapGenerator();
@@ -145,7 +145,7 @@ public class Game {
 
     /**
      * Проверяет линию огня от стрелка к цели.
-     * Возвращает танка, который находится на линии огня (если есть), или null.
+     * Возвращает id танка, который находится на линии огня (если есть), или null.
      *
      * @param shooter стреляющий танк
      * @return танк-цель или null, если на пути нет танков
@@ -235,6 +235,9 @@ public class Game {
     /**
      * Определяет зону попадания на основе относительного положения стрелка и цели.
      */
+    /**
+     * Определяет зону попадания на основе относительного положения стрелка и цели.
+     */
     private ArmorZone calculateHitZone(Tank shooter, Tank target) {
         Position shooterPos = shooter.getPosition();
         Position targetPos = target.getPosition();
@@ -242,25 +245,33 @@ public class Game {
         int dx = targetPos.x() - shooterPos.x();
         int dy = targetPos.y() - shooterPos.y();
 
-        Direction directionToTarget;
-        if (dx == 0 && dy < 0) directionToTarget = Direction.UP;
-        else if (dx == 0 && dy > 0) directionToTarget = Direction.DOWN;
-        else if (dx < 0 && dy == 0) directionToTarget = Direction.LEFT;
-        else directionToTarget = Direction.RIGHT;
+        // С какой стороны стрелок относительно цели
+        Direction sideFromShooter;
+        if (dx == 0 && dy < 0) sideFromShooter = Direction.DOWN;
+        else if (dx == 0 && dy > 0) sideFromShooter = Direction.UP;
+        else if (dx < 0 && dy == 0) sideFromShooter = Direction.RIGHT;
+        else sideFromShooter = Direction.LEFT;
 
         Direction targetFacing = target.getFacing();
 
-        if (directionToTarget == targetFacing) {
+        // Стреляют туда, куда смотрит цель → лоб
+        if (sideFromShooter == targetFacing) {
             return ArmorZone.FRONT;
-        } else if (directionToTarget == targetFacing.opposite()) {
+        }
+
+        // Явные противоположные пары → корма
+        if ((targetFacing == Direction.UP && sideFromShooter == Direction.DOWN) ||
+                (targetFacing == Direction.DOWN && sideFromShooter == Direction.UP) ||
+                (targetFacing == Direction.LEFT && sideFromShooter == Direction.RIGHT) ||
+                (targetFacing == Direction.RIGHT && sideFromShooter == Direction.LEFT)) {
             return ArmorZone.REAR;
+        }
+
+        // Определяем левый или правый борт
+        if (targetFacing == Direction.UP || targetFacing == Direction.DOWN) {
+            return sideFromShooter == Direction.LEFT ? ArmorZone.LEFT_SIDE : ArmorZone.RIGHT_SIDE;
         } else {
-            // Определяем левый или правый борт
-            if (targetFacing == Direction.UP || targetFacing == Direction.DOWN) {
-                return directionToTarget == Direction.LEFT ? ArmorZone.LEFT_SIDE : ArmorZone.RIGHT_SIDE;
-            } else {
-                return directionToTarget == Direction.UP ? ArmorZone.LEFT_SIDE : ArmorZone.RIGHT_SIDE;
-            }
+            return sideFromShooter == Direction.UP ? ArmorZone.LEFT_SIDE : ArmorZone.RIGHT_SIDE;
         }
     }
 
