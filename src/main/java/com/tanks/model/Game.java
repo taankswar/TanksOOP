@@ -39,6 +39,56 @@ public class Game {
     }
 
     /**
+     * Проверяет линию огня из произвольной позиции в произвольном направлении.
+     * Не изменяет состояние — используется ботами для оценки хода.
+     *
+     * @param from      позиция начала луча
+     * @param direction направление луча
+     * @return первый танк на луче или null
+     */
+    public Tank lineOfSight(Position from, Direction direction) {
+        Position pos = from;
+        while (true) {
+            pos = pos.plus(direction);
+            if (!board.isInside(pos.x(), pos.y())) {
+                return null;
+            }
+            if (board.blocksShot(pos.x(), pos.y())) {
+                return null;
+            }
+            Tank target = findTankAt(pos);
+            if (target != null) {
+                return target;
+            }
+        }
+    }
+
+    /**
+     * Считает, сколько клеток можно пройти из позиции в направлении,
+     * не упираясь в границы, препятствия и танки.
+     *
+     * @param from  стартовая позиция
+     * @param dir   направление
+     * @param limit максимальное число клеток
+     * @return количество проходимых клеток (0..limit)
+     */
+    public int maxPassableCells(Position from, Direction dir, int limit) {
+        int count = 0;
+        Position cur = from;
+        for (int i = 0; i < limit; i++) {
+            Position next = cur.plus(dir);
+            if (!board.isInside(next.x(), next.y())
+                    || !board.isPassable(next.x(), next.y())
+                    || isTankAt(next)) {
+                break;
+            }
+            cur = next;
+            count++;
+        }
+        return count;
+    }
+
+    /**
      * Добавляет танк на поле.
      * Танк не может быть размещен на препятствии или поверх другого танка.
      *
@@ -151,29 +201,7 @@ public class Game {
      * @return танк-цель или null, если на пути нет танков
      */
     public Tank checkLineOfSight(Tank shooter) {
-        Position pos = shooter.getPosition();
-        Direction facing = shooter.getFacing();
-
-        // Идем по клеткам в направлении взгляда
-        while (true) {
-            pos = pos.plus(facing);
-
-            // Вышли за поле
-            if (!board.isInside(pos.x(), pos.y())) {
-                return null;
-            }
-
-            // Встретили препятствие
-            if (board.blocksShot(pos.x(), pos.y())) {
-                return null;
-            }
-
-            // Встретили танк
-            Tank target = findTankAt(pos);
-            if (target != null) {
-                return target;
-            }
-        }
+        return lineOfSight(shooter.getPosition(), shooter.getFacing());
     }
 
     /**
@@ -294,3 +322,4 @@ public class Game {
         return isTankOnCover(tank) ? 1.5 : 1.0;
     }
 }
+
