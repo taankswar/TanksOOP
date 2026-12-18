@@ -30,8 +30,7 @@ public class AggressiveStrategy extends AbstractBotStrategy {
             }
         }
 
-        // 3. Едем к врагу
-        Direction dir = directionTowards(self.getPosition(), enemy.getPosition());
-        return turnOrMove(self, dir, self.getStats().mobility(), game);
+        // 3. Едем к врагу с обходом препятствий
+        return advance(self, enemy.getPosition(), game);
     }
 }

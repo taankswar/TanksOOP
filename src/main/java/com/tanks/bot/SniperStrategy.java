@@ -35,30 +35,17 @@ public class SniperStrategy extends AbstractBotStrategy {
         // 3. Враг слишком близко — отходим
         int dist = distance(self.getPosition(), enemy.getPosition());
         if (dist < MIN_DISTANCE) {
-            Direction away = directionTowards(enemy.getPosition(), self.getPosition());
-            TurnAction retreat = turnOrMove(self, away, self.getStats().mobility(), game);
+            // Зеркальная точка «от врага» — отходим с обходом препятствий
+            Position away = new Position(
+                    2 * self.getPosition().x() - enemy.getPosition().x(),
+                    2 * self.getPosition().y() - enemy.getPosition().y());
+            TurnAction retreat = advance(self, away, game);
             if (!(retreat instanceof PassAction)) {
                 return retreat;
             }
         }
 
-        // 4. Выравниваемся по оси с меньшей дельтой (быстрее выйти на линию)
-        int dx = enemy.getPosition().x() - self.getPosition().x();
-        int dy = enemy.getPosition().y() - self.getPosition().y();
-
-        Direction alignDir;
-        int steps;
-        if (Math.abs(dx) <= Math.abs(dy) && dx != 0) {
-            alignDir = dx > 0 ? Direction.RIGHT : Direction.LEFT;
-            steps = Math.abs(dx);
-        } else if (dy != 0) {
-            alignDir = dy > 0 ? Direction.DOWN : Direction.UP;
-            steps = Math.abs(dy);
-        } else {
-            // Уже на одной вертикали, но линия заблокирована — сдвинемся на клетку
-            alignDir = Direction.RIGHT;
-            steps = 1;
-        }
-        return turnOrMove(self, alignDir, steps, game);
+        // 4. Выравниваемся/сближаемся с обходом препятствий и без перелёта
+        return advance(self, enemy.getPosition(), game);
     }
 }

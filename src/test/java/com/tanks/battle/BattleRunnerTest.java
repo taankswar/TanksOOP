@@ -123,4 +123,12 @@ class BattleRunnerTest {
         assertInstanceOf(HeavyTank.class, heavy);
         assertEquals(2, heavy.getStats().mobility());
     }
+
+    @Test
+    void noPassLoopAggressiveVsDefensive() {
+        BattleResult r = new BattleRunner().run(
+                Battles.standard1v1(42L, TankType.LIGHT, TankType.HEAVY),
+                bots(new AggressiveStrategy(), new DefensiveStrategy()));
+        assertNotNull(r.winnerId(), "Бой должен закончиться победой, а не 300 PASS/качелями");
+    }
 }

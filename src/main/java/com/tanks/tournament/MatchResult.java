@@ -10,3 +10,4 @@ package com.tanks.tournament;
  */
 public record MatchResult(String first, String second, long seed, String winner) {
 }
+

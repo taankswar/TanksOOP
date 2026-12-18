@@ -1,0 +1,1506 @@
+{
+  "seed" : 42,
+  "first" : "LIGHT",
+  "second" : "HEAVY",
+  "moves" : [ {
+    "tankId" : "T1",
+    "action" : "MOVE",
+    "cells" : 5,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "DOWN"
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "LEFT"
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 2,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  } ]
+}

@@ -8,28 +8,21 @@ import com.tanks.model.*;
  */
 public class DefensiveStrategy extends AbstractBotStrategy {
 
-    private static final int CLOSE_DISTANCE = 6;
-
     @Override
     public TurnAction decideTurn(Tank self, Game game) {
         Tank enemy = nearestEnemy(self, game);
         boolean onCover = game.isTankOnCover(self);
 
-        // 1. Стреляем с укрытия или по близкому врагу
+        // 1. Стреляем при любой видимости
         if (canShootNow(self, game)) {
-            boolean close = enemy != null
-                    && distance(self.getPosition(), enemy.getPosition()) <= CLOSE_DISTANCE;
-            if (onCover || close) {
-                return new ShootAction();
-            }
+            return new ShootAction();
         }
 
         // 2. Не на укрытии — ищем ближайшее и едем туда
         if (!onCover) {
             Position cover = nearestFreeCover(self, game);
             if (cover != null) {
-                Direction dir = directionTowards(self.getPosition(), cover);
-                TurnAction action = turnOrMove(self, dir, self.getStats().mobility(), game);
+                TurnAction action = advance(self, cover, game);
                 if (!(action instanceof PassAction)) {
                     return action;
                 }

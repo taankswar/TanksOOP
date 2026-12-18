@@ -116,4 +116,41 @@ public abstract class AbstractBotStrategy implements BotStrategy {
                         .thenComparingInt(Position::y))
                 .orElse(null);
     }
+
+    /** Дельта до цели по оси направления — чтобы не перелетать нужную строку/столбец. */
+    protected int axisDelta(Direction d, Position from, Position to) {
+        return (d == Direction.LEFT || d == Direction.RIGHT)
+                ? Math.abs(to.x() - from.x())
+                : Math.abs(to.y() - from.y());
+    }
+
+    /** Запасное направление: перпендикулярная ось к цели (обход препятствия). */
+    protected Direction secondaryTowards(Position from, Position to) {
+        int dx = to.x() - from.x();
+        int dy = to.y() - from.y();
+        if (dx == 0 && dy == 0) return null;
+        if (Math.abs(dx) >= Math.abs(dy)) {
+            return dy > 0 ? Direction.DOWN : Direction.UP;
+        }
+        return dx > 0 ? Direction.RIGHT : Direction.LEFT;
+    }
+
+    /**
+     * Идти к цели с обходом препятствий и без перелёта нужной оси.
+     * Пробует основное направление, затем перпендикулярное, затем любое свободное.
+     * Шаги ограничены дельтой по оси движения, поэтому танк не перелетает цель.
+     */
+    protected TurnAction advance(Tank self, Position target, Game game) {
+        Direction primary = directionTowards(self.getPosition(), target);
+        Direction secondary = secondaryTowards(self.getPosition(), target);
+        Direction[] tries = {primary, secondary, Direction.UP, Direction.DOWN, Direction.LEFT, Direction.RIGHT};
+        for (Direction d : tries) {
+            if (d == null) continue;
+            int steps = Math.min(self.getStats().mobility(), axisDelta(d, self.getPosition(), target));
+            if (steps > 0 && game.maxPassableCells(self.getPosition(), d, steps) > 0) {
+                return turnOrMove(self, d, steps, game);
+            }
+        }
+        return new PassAction();
+    }
 }
