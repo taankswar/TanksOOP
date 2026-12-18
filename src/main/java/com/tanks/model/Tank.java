@@ -40,6 +40,25 @@ public abstract class Tank {
         return !isDestroyed() && currentAmmo > 0;
     }
 
+    /**
+     * Восстанавливает HP и боезапас из сохранения.
+     * Используется только при загрузке партии, не в игровой логике.
+     *
+     * @param hp   текущее HP (0..maxHp)
+     * @param ammo текущий боезапас (0..maxAmmo)
+     * @throws IllegalArgumentException если значения вне допустимых границ
+     */
+    public void restoreState(int hp, int ammo) {
+        if (hp < 0 || hp > stats.maxHp()) {
+            throw new IllegalArgumentException("HP вне границ: " + hp);
+        }
+        if (ammo < 0 || ammo > stats.maxAmmo()) {
+            throw new IllegalArgumentException("Боезапас вне границ: " + ammo);
+        }
+        this.currentHp = hp;
+        this.currentAmmo = ammo;
+    }
+
     // --- Логика боя ---
 
     /**

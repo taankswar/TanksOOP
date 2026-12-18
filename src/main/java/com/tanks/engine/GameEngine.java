@@ -13,8 +13,29 @@ public class GameEngine {
     private int currentTurnIndex;
 
     public GameEngine(Game game) {
+        this(game, 0);
+    }
+
+    /**
+     * Создаёт движок с заданным индексом хода (для загрузки партии).
+     *
+     * @param game             партия
+     * @param currentTurnIndex индекс танка, чей сейчас ход
+     */
+    public GameEngine(Game game, int currentTurnIndex) {
         this.game = game;
-        this.currentTurnIndex = 0;
+        if (currentTurnIndex < 0 ||
+                (!game.getTanks().isEmpty() && currentTurnIndex >= game.getTanks().size())) {
+            throw new IllegalArgumentException("Некорректный индекс хода: " + currentTurnIndex);
+        }
+        this.currentTurnIndex = currentTurnIndex;
+    }
+
+    /**
+     * @return индекс танка, чей сейчас ход
+     */
+    public int getCurrentTurnIndex() {
+        return currentTurnIndex;
     }
 
     /**

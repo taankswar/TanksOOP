@@ -25,4 +25,17 @@ public final class TankFactory {
             case HEAVY -> new HeavyTank(id, pos, facing);
         };
     }
+
+    /**
+     * Определяет тип техники по конкретному классу танка.
+     *
+     * @param tank танк
+     * @return тип техники
+     */
+    public static TankType typeOf(Tank tank) {
+        if (tank instanceof LightTank) return TankType.LIGHT;
+        if (tank instanceof MediumTank) return TankType.MEDIUM;
+        if (tank instanceof HeavyTank) return TankType.HEAVY;
+        throw new IllegalArgumentException("Неизвестный тип танка: " + tank.getClass());
+    }
 }
