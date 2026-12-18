@@ -13,6 +13,7 @@ public class Game {
     private final Board board;
     private final List<Tank> tanks;
     private final Random random;
+    private final long seed;
 
     /**
      * Инициализирует новую игру.
@@ -22,12 +23,21 @@ public class Game {
      * @param height высота поля
      */
     public Game(long seed, int width, int height) {
+        this.seed = seed;
         // единый генератор на всю игру
         this.random = new Random(seed);
 
         MapGenerator generator = new MapGenerator();
         this.board = generator.generate(width, height, this.random);
         this.tanks = new ArrayList<>();
+    }
+
+    /**
+     * Возвращает зерно генерации карты.
+     * @return seed партии
+     */
+    public long getSeed() {
+        return seed;
     }
 
     public Board getBoard() {
