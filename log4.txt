@@ -1,0 +1,76 @@
+{
+  "seed" : 42,
+  "first" : "LIGHT",
+  "second" : "HEAVY",
+  "moves" : [ {
+    "tankId" : "T1",
+    "action" : "MOVE",
+    "cells" : 5,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "MOVE",
+    "cells" : 1,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "MOVE",
+    "cells" : 5,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "UP"
+  }, {
+    "tankId" : "T1",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "DOWN"
+  }, {
+    "tankId" : "T2",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "MOVE",
+    "cells" : 1,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "RIGHT"
+  }, {
+    "tankId" : "T2",
+    "action" : "PASS",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "MOVE",
+    "cells" : 4,
+    "direction" : null
+  }, {
+    "tankId" : "T2",
+    "action" : "SHOOT",
+    "cells" : 0,
+    "direction" : null
+  }, {
+    "tankId" : "T1",
+    "action" : "ROTATE",
+    "cells" : 0,
+    "direction" : "DOWN"
+  }, {
+    "tankId" : "T2",
+    "action" : "SHOOT",
+    "cells" : 0,
+    "direction" : null
+  } ]
+}

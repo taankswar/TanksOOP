@@ -2,16 +2,23 @@ package com.tanks.view;
 
 import com.tanks.engine.GameEngine;
 import com.tanks.model.*;
+import com.tanks.persistence.GameSaver;
+import com.tanks.persistence.LoadedGame;
+
+import java.nio.file.Path;
 import java.util.List;
 import java.util.Scanner;
 
 /**
  * Консольный интерфейс игры.
+ * Отвечает за отрисовку поля, ввод команд пользователя и вывод событий.
+ * Механика отделена от вывода: движок возвращает события, View их отображает.
  */
 public class ConsoleView {
 
-    private final GameEngine engine;
+    private GameEngine engine;
     private final Scanner scanner;
+    private final GameSaver saver = new GameSaver();
 
     public ConsoleView(GameEngine engine) {
         this.engine = engine;
@@ -20,12 +27,18 @@ public class ConsoleView {
 
     /**
      * Запускает игровой цикл.
-     */
-    /**
-     * Запускает игровой цикл.
+     * Завершается при победе одного из танков или ничьей.
      */
     public void start() {
         System.out.println("=== ТАНКИ ===");
+        System.out.println();
+        System.out.println("Команды:");
+        System.out.println("  m <1-5>              - движение вперёд");
+        System.out.println("  r <UP|DOWN|LEFT|RIGHT> - поворот");
+        System.out.println("  s                    - выстрел");
+        System.out.println("  p                    - пропуск хода");
+        System.out.println("  save <файл>          - сохранить состояние");
+        System.out.println("  load <файл>          - загрузить состояние");
         System.out.println();
 
         while (true) {
@@ -38,23 +51,55 @@ public class ConsoleView {
             }
 
             System.out.println("--- Ход танка " + currentTank.getId() + " ---");
-            System.out.println("Тип: " + currentTank.getClass().getSimpleName() +
-                    " | HP: " + currentTank.getCurrentHp() + "/" + currentTank.getStats().maxHp() +
-                    " | Боезапас: " + currentTank.getCurrentAmmo() + "/" + currentTank.getStats().maxAmmo() +
-                    " | Подвижность: " + currentTank.getStats().mobility() +
-                    " | Направление: " + currentTank.getFacing());
+            System.out.println("Тип: " + currentTank.getClass().getSimpleName()
+                    + " | HP: " + currentTank.getCurrentHp() + "/" + currentTank.getStats().maxHp()
+                    + " | Боезапас: " + currentTank.getCurrentAmmo() + "/" + currentTank.getStats().maxAmmo()
+                    + " | Подвижность: " + currentTank.getStats().mobility()
+                    + " | Направление: " + currentTank.getFacing());
             System.out.println();
 
             printBoard();
 
-            System.out.println("Команды: m <1-5> - движение, r <UP|DOWN|LEFT|RIGHT> - поворот, s - выстрел, p - пропуск");
             System.out.print("Ваш ход: ");
             String command = scanner.nextLine().trim().toLowerCase();
 
+            // --- Сохранение состояния ---
+            if (command.startsWith("save ")) {
+                String file = command.substring(5).trim();
+                if (file.isEmpty()) {
+                    System.out.println("Укажите имя файла: save <файл>");
+                    continue;
+                }
+                try {
+                    saver.save(engine.getGame(), engine, Path.of(file));
+                    System.out.println("Состояние сохранено: " + file);
+                } catch (Exception e) {
+                    System.out.println("Ошибка сохранения: " + e.getMessage());
+                }
+                continue;
+            }
+
+            // --- Загрузка состояния ---
+            if (command.startsWith("load ")) {
+                String file = command.substring(5).trim();
+                if (file.isEmpty()) {
+                    System.out.println("Укажите имя файла: load <файл>");
+                    continue;
+                }
+                try {
+                    LoadedGame loaded = saver.load(Path.of(file));
+                    this.engine = loaded.engine();
+                    System.out.println("Состояние загружено. Продолжаем.");
+                } catch (Exception e) {
+                    System.out.println("Ошибка загрузки: " + e.getMessage());
+                }
+                continue;
+            }
+
+            // --- Парсинг игровых команд ---
             TurnAction action = parseCommand(command);
             if (action == null) {
-                System.out.println("❌ Неверная команда. Попробуйте снова.");
-                System.out.println("Примеры: m 3, r UP, s, p");
+                System.out.println("Неверная команда. Попробуйте снова.");
                 continue;
             }
 
@@ -77,6 +122,9 @@ public class ConsoleView {
 
     /**
      * Парсит команду пользователя.
+     *
+     * @param command строка команды
+     * @return действие или null, если команда не распознана
      */
     private TurnAction parseCommand(String command) {
         if (command.equals("p")) {
@@ -119,11 +167,11 @@ public class ConsoleView {
                 System.out.println("Танк " + e.tankId() + " повернулся " + e.oldFacing() + " -> " + e.newFacing());
             } else if (event instanceof ShootEvent e) {
                 if (e.penetrated()) {
-                    System.out.println("Танк " + e.shooterId() + " выстрелил в " + e.targetId() +
-                            " -> ПОПАДАНИЕ в " + e.hitZone() + ", урон " + e.damage());
+                    System.out.println("Танк " + e.shooterId() + " выстрелил в " + e.targetId()
+                            + " -> ПОПАДАНИЕ в " + e.hitZone() + ", урон " + e.damage());
                 } else {
-                    System.out.println("Танк " + e.shooterId() + " выстрелил в " + e.targetId() +
-                            " -> НЕ ПРОБИЛ броню");
+                    System.out.println("Танк " + e.shooterId() + " выстрелил в " + e.targetId()
+                            + " -> НЕ ПРОБИЛ броню");
                 }
             } else if (event instanceof TankDestroyedEvent e) {
                 System.out.println("Танк " + e.tankId() + " УНИЧТОЖЕН!");
@@ -135,6 +183,7 @@ public class ConsoleView {
 
     /**
      * Отрисовывает поле в консоли.
+     * Легенда: . - пусто, # - укрытие, X - препятствие, ^v<> - танки
      */
     private void printBoard() {
         Board board = engine.getGame().getBoard();
@@ -150,7 +199,6 @@ public class ConsoleView {
                 Tank tank = engine.getGame().findTankAt(pos);
 
                 if (tank != null) {
-                    // Отрисовка танка
                     char symbol = switch (tank.getFacing()) {
                         case UP -> '^';
                         case DOWN -> 'v';
@@ -159,7 +207,6 @@ public class ConsoleView {
                     };
                     System.out.print(symbol + " ");
                 } else {
-                    // Отрисовка клетки
                     int cell = board.getCell(x, y);
                     char symbol = switch (cell) {
                         case Board.EMPTY -> '.';
@@ -174,8 +221,6 @@ public class ConsoleView {
         }
 
         System.out.println("  " + "-".repeat(width * 2 + 1));
-
-        // Легенда
         System.out.println("Легенда: . - пусто, # - укрытие, X - препятствие, ^v<> - танки");
     }
 }

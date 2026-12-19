@@ -47,7 +47,7 @@ public class Main {
             System.out.println("4) Параллельный турнир");
             System.out.println("5) Сохранить состояние");
             System.out.println("6) Загрузить состояние");
-            System.out.println("7) Повтор боя из журнала");
+            //System.out.println("7) Повтор боя из журнала");
             System.out.println("0) Выход");
             String choice = ask("Выбор");
 
@@ -60,7 +60,7 @@ public class Main {
                     case "5" -> saveMenu();
                     case "6" -> { loadMenu(); return; }           // после загрузки выходим
                     case "7" -> replayMenu();
-                    case "0" -> { System.out.println("Пока!"); return; }
+                    case "0" -> { System.out.println("Выход..."); return; }
                     default -> System.out.println("Неверный пункт.");
                 }
             } catch (Exception e) {
